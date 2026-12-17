@@ -6,7 +6,7 @@ description: "How Thing W.L.L. collects, uses and protects personal data across 
 
 # Privacy Policy
 
-Last Updated: 17 Dec 2026
+Last Updated: 18 Dec 2026
 
 Thing Company ("Thing Company", "we", "us", or "our") is a digital platform operated by **Thing W.L.L**, Commercial Registration No. **196454-1**, headquartered in **Seef, Kingdom of Bahrain**.
 
@@ -23,8 +23,9 @@ This Privacy Policy applies to the following apps, each published on Google Play
 - **Train Fitness** (Android package / iOS bundle identifier **bh.thing.trainfitness**) – the **member app** of the Train Fitness gym, built on the same software as the Gym Thing member app and covered by the same section 9.
 - **GRIP Fitness** (Android package / iOS bundle identifier **bh.thing.grip**) – the **member app** of the GRIP Fitness gym, built on the same software as the Gym Thing member app and covered by the same section 9.
 - **ROGE Fitness** (Android package / iOS bundle identifier **bh.thing.roge**) – the **member app** of the ROGE Fitness gym, built on the same software as the Gym Thing member app and covered by the same section 9.
+- **BEAR Fitness Club** (Android package / iOS bundle identifier **bh.thing.bear**) – the **member app** of the BEAR Fitness Club gym, built on the same software as the Gym Thing member app and covered by the same section 9.
 
-Gym Thing and Gym Thing Admin are two separate apps with different users and different data practices: "Gym Thing" (bh.thing.gym) is for gym members, and "Gym Thing Admin" (bh.thing.gym.admin) is for gym staff. In this policy, "the Gym Thing platform" means the gym-management service behind these apps, "the member apps" means Gym Thing, Train Fitness, GRIP Fitness and ROGE Fitness, and "the staff app" means Gym Thing Admin.
+Gym Thing and Gym Thing Admin are two separate apps with different users and different data practices: "Gym Thing" (bh.thing.gym) is for gym members, and "Gym Thing Admin" (bh.thing.gym.admin) is for gym staff. In this policy, "the Gym Thing platform" means the gym-management service behind these apps, "the member apps" means Gym Thing, Train Fitness, GRIP Fitness, ROGE Fitness and BEAR Fitness Club, and "the staff app" means Gym Thing Admin.
 
 Other apps we may publish for the Gym Thing platform are also covered by this policy.
 
@@ -38,7 +39,7 @@ This Privacy Policy applies to:
 - Buyers and sellers using the Platform
 - Visitors to Thing Company's landing website
 - Employees and managers of subscribing gyms who use the staff app (Gym Thing Admin)
-- Members of subscribing gyms who use a member app (Gym Thing, Train Fitness, GRIP Fitness or ROGE Fitness)
+- Members of subscribing gyms who use a member app (Gym Thing, Train Fitness, GRIP Fitness, ROGE Fitness or BEAR Fitness Club)
 
 The Thing Company marketplace is intended for users of all ages; where legally required, consent is obtained from a parent or legal guardian. The Gym Thing platform apps are not directed at children: accounts in those apps are created by the gym, as described in sections 9.8 and 13.
 
@@ -138,7 +139,7 @@ The following applies to the **Thing Company marketplace platform** (buying and 
 - Marketplace personal data is hosted primarily on AWS infrastructure located in Bahrain
 - We do not intentionally transfer marketplace personal data outside the Kingdom of Bahrain
 
-This does not describe the Gym Thing platform apps. Data handled by the member apps (**Gym Thing**, **Train Fitness**, **GRIP Fitness** and **ROGE Fitness**) and **Gym Thing Admin** is hosted outside Bahrain, in the AWS eu-west-3 (Paris, European Union) region, as described in sections 8.4 and 9.4, which govern for those apps.
+This does not describe the Gym Thing platform apps. Data handled by the member apps (**Gym Thing**, **Train Fitness**, **GRIP Fitness**, **ROGE Fitness** and **BEAR Fitness Club**) and **Gym Thing Admin** is hosted outside Bahrain, in the AWS eu-west-3 (Paris, European Union) region, as described in sections 8.4 and 9.4, which govern for those apps.
 
 Marketplace data is retained only for as long as required for operational, legal, or regulatory purposes. Retention for the Gym Thing platform apps is described in sections 8.6 and 9.7.
 
@@ -181,9 +182,9 @@ Gym Thing Admin does not use any third-party analytics or crash-reporting SDKs.
 
 We retain this data for as long as your account or employment record with your employer gym is active, and as required by the employer's legal and payroll record-keeping obligations. To request deletion, contact [hello@thing.bh](mailto:hello@thing.bh) or see our [Account & Data Deletion](/data-deletion/) page.
 
-## 9. Member Apps (Gym Thing, Train Fitness, GRIP Fitness and ROGE Fitness)
+## 9. Member Apps (Gym Thing, Train Fitness, GRIP Fitness, ROGE Fitness and BEAR Fitness Club)
 
-This section applies specifically to **Gym Thing** (package/bundle id **bh.thing.gym**) to **Train Fitness** (package/bundle id **bh.thing.trainfitness**), to **GRIP Fitness** (package/bundle id **bh.thing.grip**) and to **ROGE Fitness** (package/bundle id **bh.thing.roge**), the member apps used by members of gyms subscribed to the Gym Thing platform. For these apps it applies instead of sections 3 to 7 and 11, which describe the Thing Company marketplace only. It does not apply to the staff app "Gym Thing Admin" (bh.thing.gym.admin), which is covered by section 8. All member apps are published on Google Play by the developer "Thing W.L.L." and on the Apple App Store by "Thing W.L.L". Member accounts are created by your gym; you activate yours in the app with a code emailed to you and then sign in with your email address and password.
+This section applies specifically to **Gym Thing** (package/bundle id **bh.thing.gym**) to **Train Fitness** (package/bundle id **bh.thing.trainfitness**), to **GRIP Fitness** (package/bundle id **bh.thing.grip**) to **ROGE Fitness** (package/bundle id **bh.thing.roge**) and to **BEAR Fitness Club** (package/bundle id **bh.thing.bear**), the member apps used by members of gyms subscribed to the Gym Thing platform. For these apps it applies instead of sections 3 to 7 and 11, which describe the Thing Company marketplace only. It does not apply to the staff app "Gym Thing Admin" (bh.thing.gym.admin), which is covered by section 8. All member apps are published on Google Play by the developer "Thing W.L.L." and on the Apple App Store by "Thing W.L.L". Member accounts are created by your gym; you activate yours in the app with a code emailed to you and then sign in with your email address and password.
 
 ### 9.1 Data We Collect
 
