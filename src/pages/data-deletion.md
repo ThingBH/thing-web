@@ -1,12 +1,12 @@
 ---
 layout: ../layouts/Prose.astro
 title: "Account & Data Deletion · Thing"
-description: "How to request deletion of your account and personal data for Gym Thing, Train Fitness, Gym Thing Admin and the Thing Company platform."
+description: "How to request deletion of your account and personal data for Gym Thing, Train Fitness, GRIP Fitness, ROGE Fitness, Gym Thing Admin and the Thing Company platform."
 ---
 
 # Account & Data Deletion
 
-Last Updated: 12 Oct 2026
+Last Updated: 17 Dec 2026
 
 **Operator:** Thing W.L.L (Commercial Registration No. 196454-1), based in Seef, Bahrain
 
@@ -16,6 +16,8 @@ This page explains how to request deletion of your account and personal data for
 
 - **Gym Thing** (**bh.thing.gym**) – the member app, for members of gyms on the Gym Thing platform
 - **Train Fitness** (**bh.thing.trainfitness**) – the member app of the Train Fitness gym
+- **GRIP Fitness** (**bh.thing.grip**) – the member app of the GRIP Fitness gym
+- **ROGE Fitness** (**bh.thing.roge**) – the member app of the ROGE Fitness gym
 - **Gym Thing Admin** (**bh.thing.gym.admin**) – the staff app, for gym employees and managers (a separate app from the Gym Thing member app)
 - The Thing Company platform and thing.bh website
 
@@ -23,12 +25,12 @@ All are published on Google Play by the developer "Thing W.L.L." and on the Appl
 
 ## Current Status
 
-Account deletion is carried out on request. In the member apps (Gym Thing and Train Fitness) you can start a deletion request in the app (Profile → Delete account), which opens this page, or you can start it directly on this page by following the steps below. Members can also ask their gym. For the staff app (Gym Thing Admin) and the Thing Company platform and website, follow the steps below.
+Account deletion is carried out on request. In the member apps (Gym Thing, Train Fitness, GRIP Fitness and ROGE Fitness) you can start a deletion request in the app (Profile → Delete account), which opens this page, or you can start it directly on this page by following the steps below. Members can also ask their gym. For the staff app (Gym Thing Admin) and the Thing Company platform and website, follow the steps below.
 
 ## How to Request
 
 1. Open this page – in the member apps via Profile → Delete account, or directly in a browser.
-2. Send your request from the email address on your account to [hello@thing.bh](mailto:hello@thing.bh) with the subject line "Account deletion request — Gym Thing", stating your account email, the name of your gym, and the exact name of the app – "Gym Thing" or "Train Fitness" if you are a gym member, or "Gym Thing Admin" if you are gym staff. [Tap here to open a ready-made deletion request email](mailto:hello@thing.bh?subject=Account%20deletion%20request%20%E2%80%94%20Gym%20Thing&body=I%20request%20deletion%20of%20my%20account%20and%20associated%20personal%20data.%0A%0AAccount%20email%3A%20%0AGym%20name%3A%20%0AApp%20%28Gym%20Thing%20%2F%20Train%20Fitness%20%2F%20Gym%20Thing%20Admin%29%3A%20).
+2. Send your request from the email address on your account to [hello@thing.bh](mailto:hello@thing.bh) with the subject line "Account deletion request — Gym Thing", stating your account email, the name of your gym, and the exact name of the app – "Gym Thing", "Train Fitness", "GRIP Fitness" or "ROGE Fitness" if you are a gym member, or "Gym Thing Admin" if you are gym staff. [Tap here to open a ready-made deletion request email](mailto:hello@thing.bh?subject=Account%20deletion%20request%20%E2%80%94%20Gym%20Thing&body=I%20request%20deletion%20of%20my%20account%20and%20associated%20personal%20data.%0A%0AAccount%20email%3A%20%0AGym%20name%3A%20%0AApp%20%28Gym%20Thing%20%2F%20Train%20Fitness%20%2F%20GRIP%20Fitness%20%2F%20ROGE%20Fitness%20%2F%20Gym%20Thing%20Admin%29%3A%20).
 3. We confirm by reply (we may first ask you to verify your identity) and delete your account and the associated personal data, except the records described under "What May Be Retained" below.
 
 Members can alternatively ask their gym to make the request on their behalf, because the gym is the data controller for its members' data and Thing W.L.L processes it for the gym.
