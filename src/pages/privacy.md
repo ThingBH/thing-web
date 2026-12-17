@@ -6,7 +6,7 @@ description: "How Thing W.L.L. collects, uses and protects personal data across 
 
 # Privacy Policy
 
-Last Updated: 12 Oct 2026
+Last Updated: 17 Dec 2026
 
 Thing Company ("Thing Company", "we", "us", or "our") is a digital platform operated by **Thing W.L.L**, Commercial Registration No. **196454-1**, headquartered in **Seef, Kingdom of Bahrain**.
 
@@ -21,12 +21,14 @@ This Privacy Policy applies to the following apps, each published on Google Play
 - **Gym Thing** (Android package / iOS bundle identifier **bh.thing.gym**) – the **member app** of the Gym Thing platform, used by members (customers) of gyms that subscribe to the platform (see section 9).
 - **Gym Thing Admin** (Android package / iOS bundle identifier **bh.thing.gym.admin**) – the **staff app** of the Gym Thing platform, used by employees and managers of gyms that subscribe to the platform (see section 8).
 - **Train Fitness** (Android package / iOS bundle identifier **bh.thing.trainfitness**) – the **member app** of the Train Fitness gym, built on the same software as the Gym Thing member app and covered by the same section 9.
+- **GRIP Fitness** (Android package / iOS bundle identifier **bh.thing.grip**) – the **member app** of the GRIP Fitness gym, built on the same software as the Gym Thing member app and covered by the same section 9.
+- **ROGE Fitness** (Android package / iOS bundle identifier **bh.thing.roge**) – the **member app** of the ROGE Fitness gym, built on the same software as the Gym Thing member app and covered by the same section 9.
 
-Gym Thing and Gym Thing Admin are two separate apps with different users and different data practices: "Gym Thing" (bh.thing.gym) is for gym members, and "Gym Thing Admin" (bh.thing.gym.admin) is for gym staff. In this policy, "the Gym Thing platform" means the gym-management service behind these apps, "the member apps" means Gym Thing and Train Fitness, and "the staff app" means Gym Thing Admin.
+Gym Thing and Gym Thing Admin are two separate apps with different users and different data practices: "Gym Thing" (bh.thing.gym) is for gym members, and "Gym Thing Admin" (bh.thing.gym.admin) is for gym staff. In this policy, "the Gym Thing platform" means the gym-management service behind these apps, "the member apps" means Gym Thing, Train Fitness, GRIP Fitness and ROGE Fitness, and "the staff app" means Gym Thing Admin.
 
 Other apps we may publish for the Gym Thing platform are also covered by this policy.
 
-**Which sections apply to you.** Sections 3 to 7 and section 11 (Personal Data We Collect, Purpose of Processing, Payments & Escrow, Third-Party Service Providers, Data Storage & Localization, and Marketing Communications) describe the **Thing Company marketplace and the thing.bh website only**. They do not describe the Gym Thing platform apps. For the staff app, section 8 applies **instead of** those sections, and for the member apps, section 9 applies **instead of** those sections – not in addition to them. What Gym Thing, Train Fitness and Gym Thing Admin collect, use and share is set out only in sections 8 and 9. Sections 1, 2, 10 and 12 to 15 apply to all our services.
+**Which sections apply to you.** Sections 3 to 7 and section 11 (Personal Data We Collect, Purpose of Processing, Payments & Escrow, Third-Party Service Providers, Data Storage & Localization, and Marketing Communications) describe the **Thing Company marketplace and the thing.bh website only**. They do not describe the Gym Thing platform apps. For the staff app, section 8 applies **instead of** those sections, and for the member apps, section 9 applies **instead of** those sections – not in addition to them. What the member apps and Gym Thing Admin collect, use and share is set out only in sections 8 and 9. Sections 1, 2, 10 and 12 to 15 apply to all our services.
 
 ## 1. Scope of Application
 
@@ -36,7 +38,7 @@ This Privacy Policy applies to:
 - Buyers and sellers using the Platform
 - Visitors to Thing Company's landing website
 - Employees and managers of subscribing gyms who use the staff app (Gym Thing Admin)
-- Members of subscribing gyms who use a member app (Gym Thing or Train Fitness)
+- Members of subscribing gyms who use a member app (Gym Thing, Train Fitness, GRIP Fitness or ROGE Fitness)
 
 The Thing Company marketplace is intended for users of all ages; where legally required, consent is obtained from a parent or legal guardian. The Gym Thing platform apps are not directed at children: accounts in those apps are created by the gym, as described in sections 9.8 and 13.
 
@@ -136,7 +138,7 @@ The following applies to the **Thing Company marketplace platform** (buying and 
 - Marketplace personal data is hosted primarily on AWS infrastructure located in Bahrain
 - We do not intentionally transfer marketplace personal data outside the Kingdom of Bahrain
 
-This does not describe the Gym Thing platform apps. Data handled by **Gym Thing**, **Train Fitness** and **Gym Thing Admin** is hosted outside Bahrain, in the AWS eu-west-3 (Paris, European Union) region, as described in sections 8.4 and 9.4, which govern for those apps.
+This does not describe the Gym Thing platform apps. Data handled by the member apps (**Gym Thing**, **Train Fitness**, **GRIP Fitness** and **ROGE Fitness**) and **Gym Thing Admin** is hosted outside Bahrain, in the AWS eu-west-3 (Paris, European Union) region, as described in sections 8.4 and 9.4, which govern for those apps.
 
 Marketplace data is retained only for as long as required for operational, legal, or regulatory purposes. Retention for the Gym Thing platform apps is described in sections 8.6 and 9.7.
 
@@ -179,9 +181,9 @@ Gym Thing Admin does not use any third-party analytics or crash-reporting SDKs.
 
 We retain this data for as long as your account or employment record with your employer gym is active, and as required by the employer's legal and payroll record-keeping obligations. To request deletion, contact [hello@thing.bh](mailto:hello@thing.bh) or see our [Account & Data Deletion](/data-deletion/) page.
 
-## 9. Member Apps (Gym Thing and Train Fitness)
+## 9. Member Apps (Gym Thing, Train Fitness, GRIP Fitness and ROGE Fitness)
 
-This section applies specifically to **Gym Thing** (package/bundle id **bh.thing.gym**) and to **Train Fitness** (package/bundle id **bh.thing.trainfitness**), the member apps used by members of gyms subscribed to the Gym Thing platform. For these apps it applies instead of sections 3 to 7 and 11, which describe the Thing Company marketplace only. It does not apply to the staff app "Gym Thing Admin" (bh.thing.gym.admin), which is covered by section 8. Both member apps are published on Google Play by the developer "Thing W.L.L." and on the Apple App Store by "Thing W.L.L". Member accounts are created by your gym; you activate yours in the app with a code emailed to you and then sign in with your email address and password.
+This section applies specifically to **Gym Thing** (package/bundle id **bh.thing.gym**) to **Train Fitness** (package/bundle id **bh.thing.trainfitness**), to **GRIP Fitness** (package/bundle id **bh.thing.grip**) and to **ROGE Fitness** (package/bundle id **bh.thing.roge**), the member apps used by members of gyms subscribed to the Gym Thing platform. For these apps it applies instead of sections 3 to 7 and 11, which describe the Thing Company marketplace only. It does not apply to the staff app "Gym Thing Admin" (bh.thing.gym.admin), which is covered by section 8. All member apps are published on Google Play by the developer "Thing W.L.L." and on the Apple App Store by "Thing W.L.L". Member accounts are created by your gym; you activate yours in the app with a code emailed to you and then sign in with your email address and password.
 
 ### 9.1 Data We Collect
 
@@ -255,7 +257,7 @@ We implement commercially reasonable administrative, technical, and organization
 
 The Thing Company marketplace is accessible to users of all ages. Where required by law, consent must be obtained from a parent or legal guardian before collecting personal data from minors.
 
-The Gym Thing platform apps (Gym Thing, Train Fitness and Gym Thing Admin) are not directed at children. Members are registered by their gym; where a member is a minor, the gym obtains the consent of a parent or legal guardian. The staff app is used only by a gym's employees and managers.
+The Gym Thing platform apps (the member apps and Gym Thing Admin) are not directed at children. Members are registered by their gym; where a member is a minor, the gym obtains the consent of a parent or legal guardian. The staff app is used only by a gym's employees and managers.
 
 ## 14. Changes to This Policy
 
